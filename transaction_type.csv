@@ -1,0 +1,6 @@
+type_id,type_name
+1,Pago de Factura
+2,Reembolso
+3,Pago de Cuota
+4,Pago de Servicios
+5,Recarga Celular
